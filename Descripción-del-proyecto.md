@@ -1,0 +1,1 @@
+Este repositorio que hemos llamado entorno-pruebas está dedicado a la realización de diferentes ejercicios prácticos que pertenecen a la actividad Ejercicios Evaluables UA1 para la práctica de GitHub.
